@@ -1,0 +1,89 @@
+# ============================================================================
+#  .gitignore para proyecto Unity 6 (URP + XR Interaction Toolkit)
+#  VR_Room_CarlosCarame
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# Carpetas generadas por Unity (se reconstruyen al abrir el proyecto)
+# ----------------------------------------------------------------------------
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Los .meta SIEMPRE se suben, salvo los de archivos ignorados.
+# (Sin ellos Unity pierde las referencias entre assets.)
+!/[Aa]ssets/**/*.meta
+
+# ----------------------------------------------------------------------------
+# Contenido local que no forma parte del proyecto
+# ----------------------------------------------------------------------------
+# Capturas de pantalla de revision
+/[Aa]ssets/[Ss]creenshots/
+# Escenas recuperadas tras un crash de Unity
+/[Aa]ssets/_Recovery/
+
+# ----------------------------------------------------------------------------
+# IDEs: Visual Studio / Rider / VS Code
+# ----------------------------------------------------------------------------
+.vs/
+.idea/
+.vscode/
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Metadatos de archivos generados por el IDE
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# ----------------------------------------------------------------------------
+# Basura del sistema operativo
+# ----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----------------------------------------------------------------------------
+# Informes de crash / telemetria de build
+# ----------------------------------------------------------------------------
+sysinfo.txt
+crashlytics-build.properties
+
+# ----------------------------------------------------------------------------
+# Builds y paquetes
+# ----------------------------------------------------------------------------
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.keystore
+*.jks
+
+# ----------------------------------------------------------------------------
+# Addressables empaquetados / assets temporales de Android
+# ----------------------------------------------------------------------------
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+.gradle/
